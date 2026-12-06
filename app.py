@@ -1,9 +1,20 @@
-import socket
+import subprocess
+import sys
+
+subprocess.check_call([
+    sys.executable,
+    "-m",
+    "pip",
+    "install",
+    "python-magic==0.4.27"
+])
+
+import magicimport socket
 import streamlit as st
 import os
 from datetime import datetime
 import json
-import magic  # for file type detection
+import magic
 import hashlib
 
 # Set page config at the very beginning
